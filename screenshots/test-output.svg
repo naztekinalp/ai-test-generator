@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+  <rect width="1000" height="450" fill="#0f172a"/>
+  <text x="40" y="50" font-family="system-ui" font-size="22" font-weight="700" fill="#f8fafc">Generated Test Cases</text>
+  <text x="40" y="100" font-family="system-ui" font-size="15" fill="#86efac">Scenario: Successful login</text>
+  <text x="40" y="130" font-family="system-ui" font-size="14" fill="#cbd5e1">Priority: High | Risk: Medium | Automation: Yes</text>
+  <text x="40" y="170" font-family="system-ui" font-size="15" fill="#fca5a5">Scenario: Lockout after 5 failures</text>
+  <text x="40" y="200" font-family="system-ui" font-size="14" fill="#cbd5e1">Priority: Critical | Risk: High | Automation: Yes</text>
+  <text x="40" y="240" font-family="system-ui" font-size="15" fill="#93c5fd">Scenario: Empty password</text>
+  <text x="40" y="270" font-family="system-ui" font-size="14" fill="#cbd5e1">Priority: Medium | Risk: Low | Automation: Yes</text>
+  <text x="40" y="320" font-family="system-ui" font-size="14" fill="#94a3b8">+ edge cases, security, and boundary tests</text>
+</svg>

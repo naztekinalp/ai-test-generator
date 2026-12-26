@@ -3,8 +3,15 @@
 > From requirements to structured test cases in seconds.
 
 ![AI](https://img.shields.io/badge/powered%20by-AI-purple)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 A practical tool that turns user stories, feature descriptions, and acceptance criteria into high-quality, risk-aware test cases.
+
+---
+
+## Screenshots
+
+![Test Output](screenshots/test-output.svg)
 
 ---
 
@@ -26,8 +33,23 @@ Or use the examples in `/examples` as a starting point.
 
 ## Example Input → Output
 
-**Input:** Login feature with lockout after 5 failures  
-**Output:** Full Gherkin scenarios + risk-tagged table + automation notes
+**Input:**
+> Login feature with account lockout after 5 failed attempts. Users must be notified and locked for 15 minutes.
+
+**Output:**
+- Full Gherkin scenarios (happy path, lockout, recovery, empty fields, SQL injection attempt)
+- Priority & risk table
+- Automation recommendations (Playwright example)
+- Missing edge cases highlighted
+
+### Sample Table Output
+
+| Scenario              | Priority | Risk   | Automation |
+|-----------------------|----------|--------|------------|
+| Successful login      | High     | Medium | Yes        |
+| Lockout after 5 fails | Critical | High   | Yes        |
+| Empty password        | Medium   | Low    | Yes        |
+| Concurrent sessions   | Medium   | Medium | Partial    |
 
 ## Roadmap
 
