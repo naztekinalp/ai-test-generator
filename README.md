@@ -1,26 +1,48 @@
 # AI Test Generator
 
-Turn requirements and user stories into structured, high-quality test cases using AI.
+> From requirements to structured test cases in seconds.
 
-## What it does
-- Accepts a feature description or user story
-- Generates positive, negative, edge, and security test cases
-- Outputs in Gherkin + Markdown table format
-- Includes risk tagging
+![AI](https://img.shields.io/badge/powered%20by-AI-purple)
 
-## How to use
-1. Copy a prompt from `/prompts`
-2. Paste into Claude, ChatGPT, or any LLM
-3. Or run the simple Node.js CLI (coming soon)
-
-## Example
-See `examples/login-feature.md` for a full input → output sample.
-
-## Roadmap
-- [ ] CLI tool (`npx ai-test-gen`)
-- [ ] Integration with Jira / Linear
-- [ ] Cypress / Playwright code generation
-- [ ] Risk scoring engine
+A practical tool that turns user stories, feature descriptions, and acceptance criteria into high-quality, risk-aware test cases.
 
 ---
-*Designed for QA Leads and teams who want faster, more consistent test design.*
+
+## What it generates
+
+- Positive, negative, and edge scenarios
+- Gherkin (Given/When/Then)
+- Markdown tables with priority & risk
+- Security and boundary considerations
+- Automation suggestions
+
+## How to use
+
+1. Copy a prompt from `/prompts`
+2. Paste it into Claude, ChatGPT, or any LLM
+3. Get structured, ready-to-use test cases
+
+Or use the examples in `/examples` as a starting point.
+
+## Example Input → Output
+
+**Input:** Login feature with lockout after 5 failures  
+**Output:** Full Gherkin scenarios + risk-tagged table + automation notes
+
+## Roadmap
+
+- [ ] CLI (`npx ai-test-gen`)
+- [ ] Jira / Linear ticket integration
+- [ ] Direct Cypress / Playwright code generation
+- [ ] Team prompt customization
+- [ ] Quality scoring of generated cases
+
+## Who it's for
+
+- QA Engineers who want faster test design
+- Developers practicing shift-left
+- Teams standardizing their test case quality
+
+---
+
+**Created by Naz Tekinalp** — Practical AI for quality engineering.
