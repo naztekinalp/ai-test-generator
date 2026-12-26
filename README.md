@@ -1,70 +1,55 @@
 # AI Test Generator
 
-> From requirements to structured test cases in seconds.
+> From requirements to structured, risk-aware test cases.
 
 ![AI](https://img.shields.io/badge/powered%20by-AI-purple)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-A practical tool that turns user stories, feature descriptions, and acceptance criteria into high-quality, risk-aware test cases.
+A practical approach to turning user stories and acceptance criteria into high-quality test cases — with priority, risk, and automation guidance included.
 
 ---
 
-## Screenshots
-
-![Test Output](screenshots/test-output.svg)
-
----
-
-## What it generates
+## What it produces
 
 - Positive, negative, and edge scenarios
-- Gherkin (Given/When/Then)
-- Markdown tables with priority & risk
+- Clean Gherkin
+- Priority and risk tables
 - Security and boundary considerations
-- Automation suggestions
+- Automation recommendations
 
 ## How to use
 
 1. Copy a prompt from `/prompts`
-2. Paste it into Claude, ChatGPT, or any LLM
-3. Get structured, ready-to-use test cases
+2. Paste into Claude, ChatGPT, or any LLM
+3. Add your requirements
+4. Get structured output ready for review or automation
 
-Or use the examples in `/examples` as a starting point.
+## Example
 
-## Example Input → Output
+**Input:** Login with account lockout after 5 failed attempts.
 
-**Input:**
-> Login feature with account lockout after 5 failed attempts. Users must be notified and locked for 15 minutes.
+**Output includes:**
+- Full Gherkin (happy path, lockout, recovery, empty fields, brute-force)
+- Priority / risk table
+- Automation notes
+- Missing edge cases called out
 
-**Output:**
-- Full Gherkin scenarios (happy path, lockout, recovery, empty fields, SQL injection attempt)
-- Priority & risk table
-- Automation recommendations (Playwright example)
-- Missing edge cases highlighted
-
-### Sample Table Output
-
-| Scenario              | Priority | Risk   | Automation |
-|-----------------------|----------|--------|------------|
-| Successful login      | High     | Medium | Yes        |
-| Lockout after 5 fails | Critical | High   | Yes        |
-| Empty password        | Medium   | Low    | Yes        |
-| Concurrent sessions   | Medium   | Medium | Partial    |
-
-## Roadmap
-
-- [ ] CLI (`npx ai-test-gen`)
-- [ ] Jira / Linear ticket integration
-- [ ] Direct Cypress / Playwright code generation
-- [ ] Team prompt customization
-- [ ] Quality scoring of generated cases
+See `/examples` for complete samples.
 
 ## Who it's for
 
-- QA Engineers who want faster test design
+- QA Engineers who want faster, higher-quality test design
 - Developers practicing shift-left
-- Teams standardizing their test case quality
+- Teams that want more consistent test case quality
+
+## Roadmap
+
+- CLI interface
+- Direct Jira / Linear integration
+- Playwright / Cypress code generation
+- Quality scoring of generated cases
 
 ---
 
-**Created by Naz Tekinalp** — Practical AI for quality engineering.
+**Naz Tekinalp**  
+Practical AI for quality engineering.
